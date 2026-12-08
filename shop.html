@@ -3,7 +3,7 @@
 
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Armineh Flowers</title>
+    <title>Shop | Armineh Flowers</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -21,52 +21,23 @@
         <a href="index.html" class="logo">Armineh flowers</a>
 
         <div class="nav-right">
+            <a href="cart.html" aria-label="Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </a>
             <a href="https://www.instagram.com/oneflowerstop/" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
             </a>
         </div>
     </header>
-    <h1>Armineh Flowers</h1>
-    <p class="tagline">Luxury flower subscriptions</p>
-    <h2>Our Flowers</h2>
-    <a href="#" class="button">Order Now</a>
-    <p id="message"></p>
 
-    <div class="summary">
-        <p id="total" class="box">Total: $0 / month</p>
-        <p id="count" class="box">Count: 0</p>
-        <a href="#" class="button" onclick="resetOrder()">Reset</a>
+    <h1>Our Flowers</h1>
+    <div class="filters">
+        <button class="button" onclick="showAll()">all</button>
+        <button class="button" onclick="showUnder100()">under $100</button>
+        <button class="button" onclick="show100Up()">$100 and up</button>
     </div>
-
-    <ul id="orderList" class="box"></ul>
-    <p id="delivery"></p>
-    <div class="bar">
-        <div id="barFill"></div>
-    </div>
-
-    <div class="checkout">
-        <h2>Delivery details</h2>
-
-        <label for="customerName">Your name</label>
-        <input type="text" id="customerName">
-
-        <label for="address">Delivery address</label>
-        <input type="text" id="address">
-
-        <label for="deliveryDate">Delivery date</label>
-        <input type="date" id="deliveryDate">
-
-        <button type="button" class="button" onclick="placeOrder()">Place order</button>
-
-        <p id="confirmation"></p>
-
-    </div>
-
     <div class="flowers" id="flowerList"></div>
-    <a href="studio.html" class="button">Event studio</a>
-    <a href="events.html" class="button">Events</a>
-    <a href="https://www.instagram.com/oneflowerstop/">instagram</a>
-    <a href="care.html" class="button">Flower Care tips</a>
     <footer>
         <p>© 2026 Armineh Flowers</p>
         <div>
@@ -78,6 +49,7 @@
             </a>
         </div>
     </footer>
+    <script src="cart.js"></script>
     <script src="products.js"></script>
     <script src="script.js"></script>
 </body>

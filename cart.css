@@ -1,0 +1,20 @@
+.cartPage {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: left;
+}
+
+.cartItem {
+    border-bottom: 1px solid #d4a373;
+    padding: 20px 0;
+}
+
+.itemPrice {
+    color: #d4a373;
+}
+
+#cartTotal {
+    font-size: 22px;
+    color: #d4a373;
+}
